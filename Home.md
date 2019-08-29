@@ -116,7 +116,7 @@ _Note: Ensure no voltage supplied to any of the pins exceeds the abolsute maximu
 ### Software Setup
  
 * DAVE 4.4.2 and device feature 2.2.4, which can be downloaded from Infineon website. 
-    * Link to download DAVE 4.4.2: [Dave Download](https://www.segger.com/downloads/jlink/#Documentation)
+    * Link to download DAVE 4.4.2: [Dave Download](https://infineoncommunity.com/dave-download_ID645)
     * Note: The path where DAVE tool is extracted is henceforth referred to as <DAVE_PATH>.
 *	Segger J-Link tool v6.00 or greater for flashing software on XMC. 
     * Link to download Segger: J-Link tool [Download for Windows, Linux, Mac](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
