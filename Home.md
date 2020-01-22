@@ -26,7 +26,7 @@
 [tocend]: # (toc end)
 
 ## Project structure
-The project consist of the DAVE™ specific files and folders, and an integrated git submodule from the OPTIGA™ Trust M hostcode [repository](https://github.com/Infineon/optiga-trust-m). This is a ready to work DAVE™ project prepared to demonstrate features of the OPTIGA™ Trust M security chip.
+The project consists of the DAVE™ specific files and folders, and an integrated git submodule from the OPTIGA™ Trust M hostcode [repository](https://github.com/Infineon/optiga-trust-m). This is a ready to work DAVE™ project prepared to demonstrate features of the OPTIGA™ Trust M security chip.
 If you are looking for a Keil based project you can download and check out this [archive](https://github.com/Infineon/optiga-trust-m/releases/download/v1.30.885/OPTIGA_Trust_M_V1_1.30.885.zip)
 
 [Top](#top)
