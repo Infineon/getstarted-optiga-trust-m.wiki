@@ -33,7 +33,7 @@ If you are looking for a Keil based project you can download and check out this 
 
 ## System Setup
 
-This section explains the basic components required for system setup.
+This section explains the basic components required for the system setup.
 
 ### System Overview
 
