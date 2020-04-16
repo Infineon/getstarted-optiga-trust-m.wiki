@@ -1,5 +1,3 @@
-# Get Started with XMC1400 XTREME Connectivity Kit
-
 <a name="top"></a>
 
 [tocstart]: # (toc start)
