@@ -27,17 +27,17 @@
 
 ## Project structure
 The project consists of the DAVE™ specific files and folders, and an integrated git submodule from the OPTIGA™ Trust M hostcode [repository](https://github.com/Infineon/optiga-trust-m). This is a ready to work DAVE™ project prepared to demonstrate features of the OPTIGA™ Trust M security chip.
-If you are looking for a Keil based project you can download and check out this [archive](https://github.com/Infineon/optiga-trust-m/releases/download/v1.30.885/OPTIGA_Trust_M_V1_1.30.885.zip)
+If you are looking for a Keil based project you can download and check out this [archive](https://github.com/Infineon/optiga-trust-m/releases/download/v3.00.2490/OPTIGA_Trust_M_V3_3.00.2490.zip)
 
 [Top](#top)
 
 ## System Setup
 
-This section explains the basic components required for the system setup.
+This section explains the basic components required for the setup.
 
 ### System Overview
 
-![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_xmc4800iotkit.png)
+![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m3_evalkit_hw.jpg)
 
 This system consists of the following components:
 1. XMC4800 IoT Connectivity Kit v1.0 from 
@@ -159,24 +159,32 @@ _Note: Ensure no voltage supplied to any of the pins exceeds the abolsute maximu
 * `optiga --deinit`       - de-initialize optiga
 * `optiga --readdata`     - read data
 * `optiga --writedata`    - write data
+* `optiga --coprocid`     - read Co-processor UID
 * `optiga --bind`         - binding host with optiga
 * `optiga --hibernate`    - hibernate and restore
 * `optiga --counter`      - update counter
 * `optiga --protected`    - protected update
 * `optiga --hash`         - hashing of data
-* `optiga --prf`          - tls pfr sha256
+* `optiga --prf`          - tls prf sha256
 * `optiga --random`       - random number generation
 * `optiga --ecckeygen`    - ecc key pair generation
 * `optiga --ecdsasign`    - ecdsa sign
 * `optiga --ecdsaverify`  - ecdsa sign and verify signature
 * `optiga --ecdh`         - ecc diffie hellman
 * `optiga --rsakeygen`    - rsa key pair generation
-* `optiga --rsaasign`     - rsa sign
+* `optiga --rsasign`     - rsa sign
 * `optiga --rsaverify`    - rsa sign and verify signature
 * `optiga --rsaencmsg`    - rsa encrypt message
 * `optiga --rsaencsession`- rsa encrypt session
 * `optiga --rsadecstore`  - rsa decrypt and store data on chip
 * `optiga --rsaencexp`    - rsa decrypt and export data
+* `optiga --ecbencdec`    - symmetric AES ECB mode encrypt and decrypt
+* `optiga --cbcencdec`    - symmetric AES CBC mode encrypt and decrypt
+* `optiga --cbcmacenc`    - symmetric AES CBC MAC mode encrypt
+* `optiga --hmac`         - HMAC-SHA256 generation
+* `optiga --hmacverify`   - Verify HMAC
+* `optiga --hkdf`         - HKDF-SHA256 key dereviation
+* `optiga --clrautostate` - clear auto state
 
 [Top](#top)
 ## Advanced Setup
@@ -227,7 +235,7 @@ For Example,
 
 [Top](#top)
 ### Shielded Connection Control
-To execute the example without shielded connection, disable the macro OPTIGA_COMMS_SHIELDED_CONNECTION in file [`optiga_lib_config.h.`](https://github.com/Infineon/optiga-trust-m/blob/master/optiga/include/optiga/optiga_lib_config.h#L108)
+To execute the example without shielded connection, disable the macro OPTIGA_COMMS_SHIELDED_CONNECTION in file [`optiga_lib_config.h.`](https://github.com/Infineon/optiga-trust-m/blob/2901c61ef47d88c4eec01fc3ce23cd779e355224/optiga/include/optiga/optiga_lib_config_m_v3.h#L102)
 
 
 [Top](#top)
