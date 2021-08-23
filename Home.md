@@ -204,7 +204,7 @@ This section explains the steps to build and debug OPTIGA™ Trust M example app
 1. Make the connections among XMC4800 IoT Connectivity Kit, My IoT Adapter and OPTIGA™ Shield2Go.
 2. Power up the kit by connecting Micro USB cable between PC and Debugger micro USB port (**X100** Port on the board)
 3. Import example application project into DAVE IDE, by navigating through **File** -> **Import**. In Import pop-up, select Existing Projects into Workspace under General and then click Next.
-4. Browse to `<INSTALLDIR>\xmc4800_iot_kit\dave4` for Select root directory, select xmc4800_optiga_example and then click Finish.
+4. Browse to `<INSTALLDIR>\xmc4800_iot_kit\dave4` for Select root directory, select xmc4800_optiga_example and then click Finish. Note: please make sure the "Copy projects into workspace" option is **disabled**
 ![](https://github.com/Infineon/Assets/raw/master/Pictures/optiga_trust_m_howto_project_import.png)
 5. Set example project as an active project by right-click on project and select **Set Active Project**
 6. Select the build configuration by right-click on example project and then select **Build Configurations** -> **Set Active** -> **Debug**.
