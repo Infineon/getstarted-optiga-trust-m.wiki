@@ -122,7 +122,7 @@ _Note: Ensure no voltage supplied to any of the pins exceeds the abolsute maximu
     * Link to download Segger: J-Link tool [Download for Windows, Linux, Mac](https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack)
     * Link to download manual: J-Link manual [Download](https://www.segger.com/downloads/jlink/)
 * Download and install [Tera Term](https://osdn.net/projects/ttssh2/releases/) (recommended)
-* This repository either via a direct [Download](https://github.com/Infineon/getstarted-optiga-trust-m/releases) or a git clone 
+* This repository either via a direct [Download](https://github.com/Infineon/getstarted-optiga-trust-m/releases) or a `git clone --recurse-submodules https://github.com/Infineon/getstarted-optiga-trust-m.git` command
 * (optional) Build-in debugger on the board is sufficent enough for msot of use cases, however if you require more features we do recommend to use the [Segger Ozone J-Link debugger](https://www.segger.com/products/development-tools/ozone-j-link-debugger/) (the trial version is available)
 
 [Top](#top)
