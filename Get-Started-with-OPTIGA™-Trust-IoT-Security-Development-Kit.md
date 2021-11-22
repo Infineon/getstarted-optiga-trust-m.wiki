@@ -10,7 +10,10 @@ This repository contain instructions on how to get started on the above mentione
 * Create a wifi hotspot: ssid:Infineon; passwd:tischtennis
 * Hook up the board to a USB port with the micro usb cable that is shipped with the board. (you should see a blue led).
 * Wait for 20 seconds (in case you use your phone you will see one client connecting)
-* The
+* Use you phone to scan to QR code on the board to see the live data.
+* Scroll down to the graph
+* Push the user btton (labeled: USR_BTN) that you can find just down left from the QR code.
+* If you push the button a few times you will see button status that is reflected in the graph of the dashboard.
 
 ## Debug
 
