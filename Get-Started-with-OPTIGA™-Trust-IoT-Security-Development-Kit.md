@@ -20,7 +20,3 @@ In case you run into a problem and no live data can be seen on the dashboard fol
 * Make sure there is no typo in the password
 * Be sure that the USB port that you use can supply enough power to run the board (try another port)
 * If you still run into problems download teraterm and connect to the virtual Com port of the board.
-
-
-## Background
-
