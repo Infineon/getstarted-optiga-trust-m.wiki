@@ -7,6 +7,12 @@ This repository contain instructions on how to get started on the above mentione
 * You can find more information about the security chip in the core [repository](https://github.com/Infineon/optiga-trust-m)
 
 ## Quickstart
+* Create a wifi hotspot: ssid:Infineon; passwd:tischtennis
+* Hook up the board to a USB port with the micro usb cable that is shipped with the board. (you should see a blue led).
+* Wait for 20 seconds (in case you use your phone you will see one client connecting)
+* The
+
+## Debug
 
 
 ## Background
