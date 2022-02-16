@@ -14,6 +14,9 @@ This repository contain instructions on how to get started on the above mentione
 * Push the user button (labeled: USR_BTN) that you can find just down left from the QR code.
 * If you push the button a few times you will see the button status is reflected in the graph of the dashboard.
 
+## How create your own MQTT client with ModusToolbox™
+* Follow the steps here.
+
 ## Troubleshooting
 In case you run into a problem and no live data can be seen on the dashboard follow the steps below to see where things go wrong.
 * Make sure that the wifi hotspot is open (scan with your computer to see the available ssid)
