@@ -15,7 +15,7 @@ This repository contain instructions on how to get started on the above mentione
 * If you push the button a few times you will see the button status is reflected in the graph of the dashboard.
 
 ## How create your own MQTT client with ModusToolbox™
-* Follow the steps here.
+* Follow the steps [here](https://github.com/Infineon/getstarted-optiga-trust-m/wiki/How-to-use-OPTIGA%E2%84%A2-Trust-M-Security-Development-Kit-in-ModusToolbox%E2%84%A2).
 
 ## Troubleshooting
 In case you run into a problem and no live data can be seen on the dashboard follow the steps below to see where things go wrong.
