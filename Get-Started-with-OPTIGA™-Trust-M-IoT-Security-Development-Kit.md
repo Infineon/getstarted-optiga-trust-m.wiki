@@ -14,7 +14,7 @@ This repository contain instructions on how to get started on the above mentione
 * Push the user button (labeled: USR_BTN) that you can find just down left from the QR code.
 * If you push the button a few times you will see the button status is reflected in the graph of the dashboard.
 
-## How create your own MQTT client with ModusToolbox™
+## How developer your own MQTT client example with ModusToolbox™
 * Follow the steps [here](https://github.com/Infineon/getstarted-optiga-trust-m/wiki/How-to-use-OPTIGA%E2%84%A2-Trust-M-Security-Development-Kit-in-ModusToolbox%E2%84%A2).
 
 ## Troubleshooting
