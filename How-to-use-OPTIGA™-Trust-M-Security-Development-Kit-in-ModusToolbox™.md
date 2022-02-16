@@ -1,5 +1,11 @@
-* Install ModusToolbox™ from here.
-* Run ModusToolbox™
-* Choose our BSP
+* Install ModusToolbox™ from [here](https://www.infineon.com/cms/en/design-support/tools/sdk/modustoolbox-software/).
+* Install and start ModusToolbox™
+* Create new application: in Quick Panel click on "New application"
+* Choose your BSP:
+Type "DEV-01" into the dialog and choose **CYSBSYSKIT-DEV-01**.
+Click on **Next** to continue.
+![image](https://user-images.githubusercontent.com/39588888/154307440-1f58615d-bbaf-4a1f-8d65-24b8871d7dc7.png)
 * Choose MQTT client example
-* Compile and run
+Type "Secure Element" into the dialog and choose **MQTT client demonstration**.
+![image](https://user-images.githubusercontent.com/39588888/154307694-e23fd156-2121-4955-8dd4-4e31334bac60.png)
+ * Compile and run
