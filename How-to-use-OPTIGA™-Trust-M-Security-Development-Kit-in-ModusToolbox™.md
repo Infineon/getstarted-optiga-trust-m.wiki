@@ -9,4 +9,4 @@ Click on **Next** to continue.
 * Choose MQTT client example
 Type "Secure Element" into the dialog and choose **MQTT client demonstration**.
 ![image](https://user-images.githubusercontent.com/39588888/154307694-e23fd156-2121-4955-8dd4-4e31334bac60.png)
- * Compile and run
+ * Compile and run (get help [here](https://www.infineon.com/cms/en/design-support/tools/sdk/modustoolbox-software/#!?fileId=8ac78c8c7d718a49017d99a11923313b))
