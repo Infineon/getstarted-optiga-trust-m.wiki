@@ -1,6 +1,8 @@
 * Install ModusToolbox™ from [here](https://www.infineon.com/cms/en/design-support/tools/sdk/modustoolbox-software/).
 * Install and start ModusToolbox™
 * Create new application: in Quick Panel click on "New application"
+![image](https://user-images.githubusercontent.com/39588888/154308037-8b557d47-04f1-42e4-bfdc-285ffaa69e51.png)
+
 * Choose your BSP:
 Type "DEV-01" into the dialog and choose **CYSBSYSKIT-DEV-01**.
 Click on **Next** to continue.
