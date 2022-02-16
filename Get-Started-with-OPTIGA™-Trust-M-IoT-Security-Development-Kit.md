@@ -12,11 +12,11 @@ This repository contain instructions on how to get started on the above mentione
 * Wait for 20 seconds (in case you use your phone for the hotspot your phone will highlight if board is connected)
 * Use you phone to scan to QR code on the board to see the live data. (simulated [dashboard](https://d2yrti3q7clpsq.cloudfront.net/) )
 * Push the user button (labeled: USR_BTN) that you can find just down left from the QR code.
-* If you push the button a few times you will see the button status that is reflected in the graph of the dashboard.
+* If you push the button a few times you will see the button status is reflected in the graph of the dashboard.
 
 ## Troubleshooting
 In case you run into a problem and no live data can be seen on the dashboard follow the steps below to see where things go wrong.
-* Make sure that the wifi hotspot is open (scan with your computer the available ssid)
+* Make sure that the wifi hotspot is open (scan with your computer to see the available ssid)
 * Make sure there is no typo in the password
 * Be sure that the USB port that you use can supply enough power to run the board (try another port)
 * If you still run into problems download teraterm and connect to the virtual Com port of the board.
