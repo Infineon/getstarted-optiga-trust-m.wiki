@@ -6,7 +6,6 @@
 Type "DEV-01" into the dialog and choose **CYSBSYSKIT-DEV-01**.
 Click on **Next** to continue.
 ![image](https://user-images.githubusercontent.com/39588888/154307440-1f58615d-bbaf-4a1f-8d65-24b8871d7dc7.png)
-* Choose OPTIGA Cryptography example
-Type "Secure Element" into the dialog and choose **OPTIGA Cryptography**.
+* Choose Peripherals and find the **OPTIGA Cryptography** example.
 ![image](https://user-images.githubusercontent.com/12692378/162238264-67928551-5dbd-409c-9608-ea23d197f41c.png)
  * Compile and run (get help [here](https://www.infineon.com/cms/en/design-support/tools/sdk/modustoolbox-software/#!?fileId=8ac78c8c7d718a49017d99a11923313b))
