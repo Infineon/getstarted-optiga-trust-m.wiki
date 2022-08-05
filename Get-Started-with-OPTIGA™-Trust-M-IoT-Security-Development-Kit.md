@@ -2,7 +2,7 @@
 
 ## Description
 
-This repository contains instructions on how to get started with the [OPTIGA™ Trust M IoT Security Development Kit](https://www.infineon.com/cms/en/product/evaluation-boards/optiga-trust-m-iot-kit/) ( `CYSBSYSKIT-DEV-01` ). The kit comes pre-flashed and is ready to use. It will connect to AWS IoT with crypto support from [OPTIGA&trade; Trust M](https://www.infineon.com/cms/de/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-trust/optiga-trust-m-sls32aia/). We already linked the kit to the Infineon AWS IoT account and a public dashboard is available to show the live data. If you push a button on the board live data is sent from the kit which can be seen on the dashboard.
+This repository contains instructions on how to get started with the [OPTIGA™ Trust M IoT Security Development Kit](https://www.infineon.com/cms/en/product/evaluation-boards/optiga-trust-m-iot-kit/) ( `CYSBSYSKIT-DEV-01` ). The kit comes pre-flashed and is ready to use. It will connect to AWS IoT with crypto support from [OPTIGA&trade; Trust M](https://www.infineon.com/cms/de/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-trust/optiga-trust-m-sls32aia/). We already linked the kit to the Infineon AWS IoT account and a public dashboard is available to show the live data. If you push the user button on the board live data is sent from the kit which can be seen on the dashboard.
 
 You can find more information about the security chip on the product [web page](https://www.infineon.com/cms/de/product/security-smart-card-solutions/optiga-embedded-security-solutions/optiga-trust/optiga-trust-m-sls32aia/)
 
