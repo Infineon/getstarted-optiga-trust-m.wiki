@@ -11,7 +11,7 @@ You can find more information about the security chip on the product [web page](
 - [Step 1. Unpack the Kit](#step-1-kit-content)
 - [Step 2. Experience AWS IoT MQTT Demo](#step-2-experience-the-aws-iot-mqtt-demo)
 - [Step 3. Experience CIRRENT™ Cloud ID](#step-3-experience-cirrent™-cloud-id)
-- [Step 4. Develop your own ModusToolbox Application for OPTIGA Trust M](#step-4-develop-your-own-modustoolbox™-application-for-optiga™-trust-m)
+- [Step 4. Develop your own ModusToolbox™ Application for OPTIGA Trust M](#step-4-develop-your-own-modustoolbox™-application-for-optiga™-trust-m)
 - [Support material](#support-material)
 - [Troubleshooting](#troubleshooting)
 
