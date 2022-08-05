@@ -99,6 +99,8 @@ Click on **Next** to continue.
 
 ## Support material
 
+![board_top_bottom_view](https://user-images.githubusercontent.com/12692378/183075607-e1f003da-f0a9-4e33-97fc-7c2db4c32fea.png)
+
 * [Rapid IoT Kit Quick Start Guide (preliminary version)](https://github.com/Infineon/getstarted-optiga-trust-m/files/9260685/002-30996.REV.B.WEB.PDF.V2.pdf)
 * [Rapid IoT Kit Schematics (preliminary version)](https://github.com/Infineon/getstarted-optiga-trust-m/files/9260692/schematics.pdf)
 
